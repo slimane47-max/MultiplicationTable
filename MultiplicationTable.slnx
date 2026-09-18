@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MultiplicationTable.vcxproj" />
+  <Project Path="MultiplicationTable.vcxproj" Id="59fb119c-f453-4c32-9d4a-cab1a19e2e5b" />
 </Solution>
